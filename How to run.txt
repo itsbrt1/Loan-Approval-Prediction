@@ -1,0 +1,8 @@
+1) Open terminal and bash - 
+pip install pandas numpy matplotlib seaborn scikit-learn
+
+
+2) bash - cd "path_to_your_folder"
+
+
+3) bash - python loan_approval_project.py
